@@ -1,6 +1,6 @@
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=da627d&width=450&height=80&lines=Hi!👋+I'm+Hau+:\))](https://git.io/typing-svg) 
 ## About me:
-• A junior majoring in computer science and statistical and data science at Smith College 🏫<br> 
+• A recent graduate double majoring in computer science and statistical and data science at Smith College 🏫<br> 
 • A curious coder interested in increasing accessibility through tech 💻<br>
 • An artist that enjoys creative expression through music and art 🎨
 
